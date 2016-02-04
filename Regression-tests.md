@@ -22,3 +22,6 @@
 * Multiuser
 * F2FS
 * exFat
+* Capacitive key disabler
+* ~~CABC~~
+* ~~Thermal management~~
