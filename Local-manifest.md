@@ -1,4 +1,4 @@
-    <?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
     <manifest>
 
     <!-- Modified projects -->
@@ -38,7 +38,7 @@
       <project path="kernel/samsung/santos103g" name="santos10-dev/android_kernel_samsung_santos10" remote="github" revision="cm-13.0" />
 
       <project path="vendor/samsung/santos10-common" name="santos10-dev/proprietary_vendor_samsung_santos10-common" remote="github" revision="cm-13.0" />
-      <project path="vendor/samsung/santos103g" name="santos10-dev/proprietary_vendor_santos103g" remote="github" revision="cm-13.0" />
+      <project path="vendor/samsung/santos103g" name="santos10-dev/proprietary_vendor_samsung_santos103g" remote="github" revision="cm-13.0" />
       <project path="vendor/samsung/santos10wifi" name="santos10-dev/proprietary_vendor_samsung_santos10wifi" remote="github" revision="cm-13.0" />
       <project path="vendor/samsung/santos10lte" name="santos10-dev/proprietary_vendor_samsung_santos10lte" remote="github" revision="cm-13.0" />
 
