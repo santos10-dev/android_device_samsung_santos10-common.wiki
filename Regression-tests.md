@@ -1,4 +1,9 @@
 * ~~RIL (voice calls, SMS, MMS, data)~~
+* ~~Chromecast~~
+* ~~MHL~~
+* ~~DRM (Google Play Movies...)~~
+* ~~CABC~~
+* ~~Thermal management~~
 * 2D/3D acceleration
 * Sound
 * Sensors
@@ -12,9 +17,6 @@
 * HW video decoding/encoding
 * Camera (pictures, videos)
 * Miracast
-* ~~Chromecast~~
-* ~~MHL~~
-* ~~DRM (Google Play Movies...)~~
 * Tethering (Wifi, Bluetooth, USB)
 * VPN
 * Video corruption
@@ -23,5 +25,3 @@
 * F2FS
 * exFat
 * Capacitive key disabler
-* ~~CABC~~
-* ~~Thermal management~~
