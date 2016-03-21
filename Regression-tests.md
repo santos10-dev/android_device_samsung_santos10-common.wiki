@@ -4,6 +4,7 @@
 * ~~DRM (Google Play Movies...)~~
 * ~~CABC~~
 * ~~Thermal management~~
+* ~~Power profiles~~
 * 2D/3D acceleration
 * Sound
 * Sensors
