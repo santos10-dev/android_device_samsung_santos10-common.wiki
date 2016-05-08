@@ -9,6 +9,7 @@
 * Sound
 * Sensors
 * Wifi
+* Wifi-Direct
 * Bluetooth
 * SDCard
 * USB-OTG
@@ -26,3 +27,4 @@
 * F2FS
 * exFat
 * Capacitive key disabler
+* xbox controller support
