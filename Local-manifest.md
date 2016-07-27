@@ -23,7 +23,7 @@
       <project path="hardware/samsung" name="CyanogenMod/android_hardware_samsung" remote="github" revision="cm-13.0" />
 
       <project path="external/gcc-demangle" name="platform/external/gcc-demangle" remote="aosp" revision="lollipop-mr1-release" />
-      <project path="external/stlport" name="platform/external/stlport" remote="aosp" revision="lollipop-mr1-release" />
+      <project path="external/stlport" name="CyanogenMod/android_external_stlport" remote="github" revision="cm-13.0" />
 
     <!-- Device projects -->
       <project path="device/samsung/santos10-common" name="santos10-dev/android_device_samsung_santos10-common" remote="github" revision="cm-13.0" />
