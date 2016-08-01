@@ -41,6 +41,7 @@
       <project path="external/stlport" name="CyanogenMod/android_external_stlport" remote="github" revision="cm-13.0" />
 
     <!-- Device projects -->
+
       <project path="device/samsung/santos10-common" name="santos10-dev/android_device_samsung_santos10-common" remote="github" revision="cm-13.0" />
       <project path="device/samsung/santos103g" name="santos10-dev/android_device_samsung_santos103g" remote="github" revision="cm-13.0" />
       <project path="device/samsung/santos10wifi" name="santos10-dev/android_device_samsung_santos10wifi" remote="github" revision="cm-13.0" />
