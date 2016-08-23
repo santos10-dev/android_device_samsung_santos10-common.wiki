@@ -1,10 +1,11 @@
-* ~~RIL (voice calls, SMS, MMS, data)~~
+* ~~RIL (voice calls, MMS)~~
+* RIL (data, SMS)
 * ~~Chromecast~~
-* ~~MHL~~
+* MHL
 * ~~DRM (Google Play Movies...)~~
 * ~~CABC~~
 * ~~Thermal management~~
-* ~~Power profiles~~
+* Power profiles
 * 2D/3D acceleration
 * Sound
 * Sensors
