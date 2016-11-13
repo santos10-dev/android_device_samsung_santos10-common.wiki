@@ -3,7 +3,7 @@
 * ~~Chromecast~~
 * MHL
 * ~~DRM (Google Play Movies...)~~
-* ~~CABC~~
+* CABC
 * ~~Thermal management~~
 * Power profiles
 * 2D/3D acceleration
