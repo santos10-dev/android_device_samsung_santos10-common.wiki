@@ -1,8 +1,8 @@
-* ~~RIL (voice calls, MMS)~~
-* RIL (data, SMS)
+* RIL (voice calls, data, SMS, MMS)
 * ~~Chromecast~~
 * MHL
-* ~~DRM (Google Play Movies...)~~
+* ~~DRM L1~~
+* DRM L3 (Molotov TV)
 * CABC
 * ~~Thermal management~~
 * Power profiles
