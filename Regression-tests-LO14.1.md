@@ -7,7 +7,7 @@
 * ~~Thermal management~~
 * ~~Power profiles~~
 * 2D/3D acceleration
-* ~~Sound~~
+* Sound
 * Sensors
 * Wifi
 * ~~Wifi-Direct~~
@@ -18,7 +18,7 @@
 * SmartCover/LID
 * ~~IR~~
 * HW video decoding/encoding
-* ~~Camera (pictures, videos)~~
+* Camera (pictures, videos)
 * ~~Miracast~~
 * ~~Tethering (Wifi, Bluetooth, USB)~~
 * ~~VPN~~
