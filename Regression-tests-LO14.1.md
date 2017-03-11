@@ -3,29 +3,29 @@
 * ~~MHL~~
 * ~~DRM L1~~
 * ~~DRM L3 (Molotov TV)~~
-* ~~CABC~~
+* CABC
 * ~~Thermal management~~
 * ~~Power profiles~~
 * ~~2D/3D acceleration~~
 * ~~Sound~~
-* ~~Sensors~~
+* Sensors
 * ~~Wifi~~
 * ~~Wifi-Direct~~
 * ~~Bluetooth~~
 * ~~SDCard~~
 * ~~USB-OTG~~
 * ~~GPS~~
-* ~~SmartCover/LID~~
+* SmartCover/LID
 * ~~IR~~
-* ~~HW video decoding/encoding~~
+* HW video decoding/encoding
 * ~~Camera (pictures, videos)~~
 * ~~Miracast~~
 * ~~Tethering (Wifi, Bluetooth, USB)~~
 * ~~VPN~~
 * ~~Video corruption~~
-* ~~Cursor~~
-* ~~Multiuser~~
+* Cursor
+* Multiuser
 * ~~F2FS~~
 * ~~exFat~~
-* ~~Capacitive key disabler~~
+* Capacitive key disabler
 * ~~xbox controller support~~
