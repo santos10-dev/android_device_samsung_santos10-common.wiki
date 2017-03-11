@@ -6,10 +6,10 @@
 * CABC
 * ~~Thermal management~~
 * ~~Power profiles~~
-* ~~2D/3D acceleration~~
+* 2D/3D acceleration
 * ~~Sound~~
 * Sensors
-* ~~Wifi~~
+* Wifi
 * ~~Wifi-Direct~~
 * ~~Bluetooth~~
 * ~~SDCard~~
