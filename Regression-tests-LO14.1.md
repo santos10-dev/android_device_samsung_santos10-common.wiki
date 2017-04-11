@@ -2,27 +2,27 @@
 * ~~Chromecast~~
 * ~~MHL~~
 * ~~DRM L1~~
-* ~~DRM L3 (Molotov TV)~~
+* DRM L3 (Molotov TV)
 * CABC
 * ~~Thermal management~~
-* ~~Power profiles~~
+* Power profiles
 * 2D/3D acceleration
 * Sound
 * Sensors
 * Wifi
-* ~~Wifi-Direct~~
-* ~~Bluetooth~~
-* ~~SDCard~~
-* ~~USB-OTG~~
-* ~~GPS~~
+* Wifi-Direct
+* Bluetooth
+* SDCard
+* USB-OTG
+* GPS
 * SmartCover/LID
-* ~~IR~~
+* IR
 * HW video decoding/encoding
 * Camera (pictures, videos)
-* ~~Miracast~~
-* ~~Tethering (Wifi, Bluetooth, USB)~~
+* Miracast
+* Tethering (Wifi, Bluetooth, USB)
 * ~~VPN~~
-* ~~Video corruption~~
+* Video corruption
 * Cursor
 * Multiuser
 * ~~F2FS~~
