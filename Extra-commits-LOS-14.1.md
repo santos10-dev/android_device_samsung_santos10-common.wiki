@@ -1,9 +1,9 @@
 ********Commits needed to have a working ROM********
 
--- external/libavc
+-- external/libavc  
 a5c48c4 libavc: do not enforce sse4.2 for clovertrail
 
--- external/libhevc
+-- external/libhevc  
 ab370c1 libhevc: do not enforce sse4.2 for clovertrail
 
 -- frameworks/base  
@@ -35,6 +35,6 @@ e2dee7e Revert "Workaround: don't align video output frame height with 32 lines.
 ********Extra commits from my ROM********
 
 -- frameworks/base  
-2c93138820f keyguard: rotate lock screen when orientation is locked
-a1cee9bdb68 Secure and cleanup signature spoofing permission
+2c93138820f keyguard: rotate lock screen when orientation is locked  
+a1cee9bdb68 Secure and cleanup signature spoofing permission  
 1ef4110e20f Add signature Spoofing permission
