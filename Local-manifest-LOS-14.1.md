@@ -15,23 +15,11 @@
       <remove-project name="LineageOS/android_frameworks_native" />
       <project name="santos10-dev/android_frameworks_native" path="frameworks/native" remote="github" />
 
-      <remove-project name="LineageOS/android_hardware_intel_common_libmix" />
-      <project name="santos10-dev/android_hardware_intel_common_libmix" path="hardware/intel/common/libmix" remote="github" />
-
-      <remove-project name="LineageOS/android_hardware_intel_common_libva" />
-      <project name="santos10-dev/android_hardware_intel_common_libva" path="hardware/intel/common/libva" remote="github" />
-
-      <remove-project name="LineageOS/android_hardware_intel_common_libwsbm" />
-      <project name="santos10-dev/android_hardware_intel_common_libwsbm" path="hardware/intel/common/libwsbm" remote="github" />
-
       <remove-project name="LineageOS/android_hardware_intel_common_omx-components" />
       <project name="santos10-dev/android_hardware_intel_common_omx-components" path="hardware/intel/common/omx-components" remote="github" />
 
       <remove-project name="LineageOS/android_hardware_intel_img_psb_headers" />
       <project name="santos10-dev/android_hardware_intel_img_psb_headers" path="hardware/intel/img/psb_headers" remote="github" />
-
-      <remove-project name="LineageOS/android_hardware_intel_img_psb_video" />
-      <project name="santos10-dev/android_hardware_intel_img_psb_video" path="hardware/intel/img/psb_video" remote="github" />
 
     <!-- Dependencies -->
 
