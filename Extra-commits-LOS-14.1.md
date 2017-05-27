@@ -14,13 +14,6 @@ ab370c1 libhevc: do not enforce sse4.2 for clovertrail
 e84256129 sensorservice: update to N  
 c16382f16 sensorservice: Add legacy sensors fusion.  
 
--- hardware/intel/common/omx-components  
-e2dee7e Revert "Workaround: don't align video output frame height with 32 lines."  
-
--- hardware/intel/img/psb_headers  
-8ca02ac intel: libmediaparser: cleanup vbp_loader.h  
-1fce14a intel: libmediaparser: Add support for mixvbp KK blobs  
-
 ********Extra commits from my ROM********
 
 -- frameworks/base  
