@@ -15,12 +15,6 @@
       <remove-project name="LineageOS/android_frameworks_native" />
       <project name="santos10-dev/android_frameworks_native" path="frameworks/native" remote="github" />
 
-      <remove-project name="LineageOS/android_hardware_intel_common_omx-components" />
-      <project name="santos10-dev/android_hardware_intel_common_omx-components" path="hardware/intel/common/omx-components" remote="github" />
-
-      <remove-project name="LineageOS/android_hardware_intel_img_psb_headers" />
-      <project name="santos10-dev/android_hardware_intel_img_psb_headers" path="hardware/intel/img/psb_headers" remote="github" />
-
     <!-- Dependencies -->
 
       <project name="LineageOS/android_external_stlport" path="external/stlport" />
