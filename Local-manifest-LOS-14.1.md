@@ -15,6 +15,9 @@
       <remove-project name="LineageOS/android_frameworks_native" />
       <project name="santos10-dev/android_frameworks_native" path="frameworks/native" remote="github" />
 
+      <remove-project name="LineageOS/android_hardware_intel_common_omx-components" />
+      <project name="santos10-dev/android_hardware_intel_common_omx-components" path="hardware/intel/common/omx-components" remote="github" />
+
     <!-- Dependencies -->
 
       <project name="LineageOS/android_external_stlport" path="external/stlport" />
