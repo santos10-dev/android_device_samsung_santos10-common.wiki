@@ -25,3 +25,6 @@ c16382f16 sensorservice: Add legacy sensors fusion.
 2c93138820f keyguard: rotate lock screen when orientation is locked  
 a1cee9bdb68 Secure and cleanup signature spoofing permission  
 1ef4110e20f Add signature Spoofing permission
+
+-- substratum  
+substratum support using https://github.com/LineageOMS/merge_script
