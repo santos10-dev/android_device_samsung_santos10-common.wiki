@@ -12,6 +12,7 @@ ab370c1 libhevc: do not enforce sse4.2 for clovertrail
 6986871c413 inputservice: Allow disabling the usage of cursor layers.  
 
 -- frameworks/native  
+9572bf990 Enable loading multiDisplay Service  
 e84256129 sensorservice: update to N  
 c16382f16 sensorservice: Add legacy sensors fusion.  
 
