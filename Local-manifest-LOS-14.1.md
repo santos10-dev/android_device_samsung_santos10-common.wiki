@@ -3,10 +3,10 @@
 
     <!-- Modified projects -->
 
-      <remove-project name="platform/external/libavc" />
+      <remove-project name="LineageOS/android_external_libavc" />
       <project name="santos10-dev/android_external_libavc" path="external/libavc" remote="github" />
 
-      <remove-project name="platform/external/libhevc" />
+      <remove-project name="LineageOS/android_external_libhevc" />
       <project name="santos10-dev/android_external_libhevc" path="external/libhevc" remote="github" />
 
       <remove-project name="LineageOS/android_frameworks_base" />
