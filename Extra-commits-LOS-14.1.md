@@ -1,12 +1,10 @@
 ********Commits needed to have a working ROM********
 
 -- external/libavc  
-06d5cb3 libavc: set default encoder arch to ssse3 for clovertrail  
-7b8ef08 libavc: allow setting a default arch for encoder  
-a5c48c4 libavc: do not enforce sse4.2 for clovertrail  
+0dfebf2 libavc: do not enforce sse4.2 for clovertrail  
 
 -- external/libhevc  
-ab370c1 libhevc: do not enforce sse4.2 for clovertrail  
+b5911f6 libhevc: do not enforce sse4.2 for clovertrail  
 
 -- frameworks/base  
 6986871c413 inputservice: Allow disabling the usage of cursor layers.  
